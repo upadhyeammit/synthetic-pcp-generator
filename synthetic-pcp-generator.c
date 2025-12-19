@@ -53,7 +53,7 @@ system_pattern_t patterns[] = {
         .psi_cpu = 21.060,
         .psi_memory_some = 21.000,
         .psi_memory_full = 21.000,
-        .psi_io_some = 210.000,
+        .psi_io_some = 21.000,
         .psi_io_full = 21.000,
         .disk_io = 0.314
     },
@@ -64,7 +64,7 @@ system_pattern_t patterns[] = {
         .psi_cpu = 21.060,
         .psi_memory_some = 21.000,
         .psi_memory_full = 21.000,
-        .psi_io_some = 210.000,
+        .psi_io_some = 21.000,
         .psi_io_full = 21.000,
         .disk_io = 0.314
     }
